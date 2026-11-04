@@ -1,89 +1,215 @@
-
-# Client Visit and Task Management App
+# Daily Task Tracker Android Application
 
 ## Project Overview
 
-The goal of this project is to develop an Android application that helps businesses organize client visits, track activities, and manage follow-up tasks. Many businesses still rely on handwritten notes, spreadsheets, or multiple applications to keep track of their daily responsibilities. This can create unnecessary administrative work and make it difficult to locate important information.
+The goal of this project is to develop a simple Android application that helps users organize their daily responsibilities and keep track of tasks that need to be completed.
 
-My application would provide a centralized system where employees can document visits, review upcoming appointments, and track tasks that need to be completed.
+Whether someone is managing school assignments, work responsibilities, or personal errands, keeping track of everything can sometimes become overwhelming. Although there are already task management applications available, many include features that the average user may not need.
+
+My application will focus on providing a straightforward way to create, organize, and complete tasks without requiring complicated settings or account registration.
 
 ## Business Problem
 
-Businesses that provide client-based services often struggle with keeping accurate records and coordinating responsibilities. When information is spread across different systems, employees may overlook tasks or spend additional time entering the same information multiple times.
+Managing daily responsibilities can become difficult when tasks are scattered across handwritten notes, calendars, and other applications.
 
-This application aims to solve these problems by improving organization, reducing duplicate data entry, and making essential information easier to access.
+People may forget important deadlines or have trouble determining which responsibilities should be completed first.
+
+The Daily Task Tracker application aims to solve this problem by providing a centralized location where users can manage their responsibilities, review upcoming deadlines, and track completed tasks.
+
+The primary goal is to improve personal organization while keeping the application simple and accessible.
 
 ## Planned Application Features
 
-- **Client Management:** Create and maintain client profiles with relevant information.
-- **Visit Documentation:** Record visit dates, observations, and activities.
-- **Task Management:** Create, assign, and track follow-up tasks.
-- **Appointment Tracking:** View upcoming appointments and scheduled visits.
-- **Offline Functionality:** Allow employees to record information without an internet connection and synchronize it later.
-- **Cloud Synchronization:** Securely store and synchronize information across authorized devices.
-- **Notifications:** Remind users about upcoming appointments and incomplete tasks.
+The initial version of the application will include the following features:
+
+* **Task Creation:** Allow users to create tasks with a title and optional description.
+* **Task Management:** Edit or delete existing tasks.
+* **Task Completion:** Mark tasks as completed using checkboxes.
+* **Due Dates:** Assign deadlines to individual tasks.
+* **Task Organization:** Separate today's tasks from upcoming tasks.
+* **Local Data Storage:** Save tasks directly on the Android device so they remain available after closing the application.
+* **Simple Navigation:** Provide an interface that is easy to understand and navigate.
+
+### Potential Future Features
+
+Depending on development progress, additional features may include:
+
+* Task categories
+* Priority levels
+* Reminder notifications
+* Task filtering and sorting
+
+These features are not required for the initial version of the application.
 
 ## Development Tools and Technologies
 
-I plan to explore several tools throughout the development process.
+I plan to use the following technologies throughout the project.
 
-| Technology | Purpose |
-|---|---|
-| MIT App Inventor | Build and test an initial application prototype |
-| Android Studio | Develop more advanced Android functionality |
-| Kotlin | Programming language for native Android development |
-| Google Cloud | Explore cloud data storage and synchronization |
-| GitHub | Manage source code, documentation, and version history |
-| Android Emulator | Test application functionality on virtual devices |
+| Technology       | Purpose                                              |
+| ---------------- | ---------------------------------------------------- |
+| Android Studio   | Primary development environment                      |
+| Kotlin           | Programming language used to develop the application |
+| Jetpack Compose  | Create the application's user interface              |
+| Room Database    | Store task information locally                       |
+| GitHub           | Manage source code and document project progress     |
+| Android Emulator | Test the application on virtual Android devices      |
+| Pen and Paper    | Create initial application wireframes                |
 
-These technologies will allow me to compare different approaches to mobile application development and determine which tools best support the application's requirements.
+I selected these tools because they are commonly used in modern Android development and provide an opportunity to gain practical experience developing native Android applications.
+
+## Application Design and Wireframes
+
+Before beginning development, I will create wireframes to plan the application's layout and navigation.
+
+The initial wireframes will be drawn by hand using pen and paper. Afterward, I will create digital versions to help visualize the final design.
+
+The application will initially have three primary screens.
+
+### 1. Home Screen
+
+The home screen will display the user's tasks.
+
+Planned elements include:
+
+* Application title
+* Today's tasks
+* Upcoming tasks
+* Checkboxes to mark tasks as completed
+* Button to create a new task
+
+### 2. Add Task Screen
+
+This screen will allow users to enter information about a new task.
+
+Planned elements include:
+
+* Task title
+* Task description
+* Due date
+* Save button
+* Cancel button
+
+### 3. Task Details Screen
+
+This screen will allow users to review and manage existing tasks.
+
+Planned elements include:
+
+* Task title and description
+* Due date
+* Completion status
+* Edit button
+* Delete button
+
+The wireframes will help identify possible navigation problems and layout improvements before development begins.
+
+### Wireframe Documentation
+
+**Hand-Drawn Wireframe:** To be added after completing the initial sketch.
+
+**Digital Wireframe:** To be added after creating the digital version.
+
+These designs may change as the application is developed and tested.
 
 ## Application Design and Security
 
-The application should have a simple interface that allows users to complete common tasks without navigating through unnecessary menus.
+The application will focus on simplicity and ease of use.
 
-Security will also be an important consideration. Future development would include user authentication, access controls, encrypted communication, and appropriate protection of sensitive information. During initial development, I plan to use fictional client information rather than actual personal records.
+Users should be able to open the application, review their responsibilities, and create or complete tasks without navigating through unnecessary menus.
+
+The initial version will not require internet access or user registration.
+
+Task information will be stored locally using Android's Room database library.
+
+This approach reduces the complexity of development while allowing the application to function without an internet connection.
+
+Testing will use fictional tasks rather than sensitive personal information.
 
 ## Development Plan
 
-**Phase 1: Planning and Research**
+### Phase 1: Planning and Research
 
-Identify the business requirements, target users, application features, and appropriate development tools.
+Identify the application's purpose, target users, required features, and development tools.
 
-**Phase 2: Initial Prototype**
+Create initial hand-drawn and digital wireframes to establish the application's layout.
 
-Use MIT App Inventor to create a simple application interface with basic client information, visit documentation, and task tracking.
+### Phase 2: User Interface Development
 
-**Phase 3: Application Development**
+Use Android Studio, Kotlin, and Jetpack Compose to develop the application's primary screens.
 
-Explore Android Studio and Kotlin to improve functionality, introduce persistent data storage, and implement additional features.
+Focus on creating a functional interface with basic navigation.
 
-**Phase 4: Testing and Improvements**
+### Phase 3: Task Management Functionality
 
-Test application performance, usability, security, and compatibility across different Android devices.
+Implement the application's primary features, including:
 
-**Phase 5: Cloud Integration**
+* Creating tasks
+* Editing tasks
+* Deleting tasks
+* Marking tasks as completed
+* Assigning due dates
 
-Explore connecting the application to Google Cloud to securely synchronize information between authorized users and devices.
+### Phase 4: Local Data Storage
+
+Integrate the Room database library to save and retrieve task information.
+
+Verify that tasks remain available after the application is closed and reopened.
+
+### Phase 5: Testing and Improvements
+
+Test the application using the Android Emulator.
+
+Evaluate navigation, task management functionality, data storage, and overall usability.
+
+Fix any problems identified during testing.
+
+If time permits, explore additional features such as categories or reminder notifications.
 
 ## Role of GitHub
 
-GitHub will serve as the central location for tracking the application's development. It will allow me to document progress, maintain version history, organize project tasks, and preserve previous versions of the application.
+GitHub will serve as the central location for managing the application's source code and documenting development progress.
 
-As development progresses, I can also explore using GitHub Actions to automate testing and support application deployment.
+I will use GitHub to:
+
+* Maintain version history
+* Store application source code
+* Document development milestones
+* Track improvements and issues
+* Maintain project documentation through the Wiki
+
+As development progresses, the repository will provide a record of the decisions, challenges, and improvements made throughout the project.
 
 ## Expected Benefits
 
-The primary benefit of this application would be improving efficiency for businesses that manage ongoing client relationships.
+The primary benefit of the Daily Task Tracker application will be helping users stay organized and manage their responsibilities more efficiently.
 
-By bringing visit documentation, appointment tracking, and task management into one system, employees could spend less time managing paperwork and more time providing services.
+By providing a simple way to record tasks, track deadlines, and mark completed activities, the application can reduce the likelihood of overlooking important responsibilities.
+
+From a development perspective, the project will provide practical experience with Android Studio, Kotlin, user interface design, local databases, and application testing.
 
 ## Project Status
 
-**Current stage:** Planning and initial development.
+**Current Stage:** Planning and application design.
+
+**Application:** Daily Task Tracker
+
+**Development Platform:** Android
+
+**Primary Development Tools:** Android Studio, Kotlin, and Jetpack Compose
+
+**Current Objectives:**
+
+* Finalize application requirements.
+* Create initial hand-drawn wireframes.
+* Convert the wireframes into digital designs.
+* Begin developing the application's interface.
 
 This Wiki will be updated throughout the course to document application features, development milestones, testing results, and lessons learned.
 
 ## Conclusion
 
-This project will provide an opportunity to apply Android development concepts to a realistic business problem. My goal is to better understand the Android ecosystem while creating an application that could eventually offer practical value to businesses and their employees.
+This project will provide an opportunity to apply Android development concepts while creating an application that serves a practical purpose.
+
+Rather than attempting to develop a complicated application with numerous features, I want to focus on building a smaller application that functions reliably and is easy to use.
+
+By the end of the course, my goal is to have a functional Android application that allows users to create, manage, and complete daily tasks while demonstrating the skills I have learned throughout the semester.
